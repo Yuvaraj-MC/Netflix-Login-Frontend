@@ -45,9 +45,9 @@ function App() {
     if (validate()) {
       setLoading(true);
 
-      const url = isSignUp
-        ? "http://localhost:5000/signup"
-        : "http://localhost:5000/login";
+     const url = isSignUp
+  ? "https://netflix-login-backend-rhin.onrender.com/signup"
+  : "https://netflix-login-backend-rhin.onrender.com/login";
 
       axios
         .post(url, {
